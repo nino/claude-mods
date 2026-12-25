@@ -1,0 +1,11 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "nino" },
+  "plugins": [
+    {
+      "name": "winter-landscape",
+      "source": "./mods/winter-landscape",
+      "description": "A snowy landscape behind the chat, and a serif chat font"
+    }
+  ]
+}
