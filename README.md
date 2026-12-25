@@ -27,3 +27,7 @@ claude plugin install winter-landscape --marketplace nino/claude-mods
 ```
 
 Only one theme shows at a time, so enable one theme mod at once.
+
+## License
+
+[MIT](LICENSE)
